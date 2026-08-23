@@ -499,7 +499,7 @@ export default {
           </div>
           <div class="meta-item">
             <span class="meta-label">Status</span>
-            <span class="meta-value">In development</span>
+            <span class="meta-value">In post-production</span>
           </div>
         </div>
       </section>
